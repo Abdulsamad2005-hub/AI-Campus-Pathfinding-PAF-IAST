@@ -1,0 +1,14 @@
+AI Campus Pathfinding & Smart Route Optimizer - COMP-212L Semester Project
+Group: Abdul Samad Sabir (B25F2488AI089, Lead), Obaid Ali (B25F2551AI097), Sammar Shoaib Abbasi (B25F2033AI104)
+
+STATUS: Our project is COMPLETE. All promised features are made and working:
+A* agent, BFS comparison, dynamic re-routing, Pandas route analytics,
+OOP Grid/Node/Pathfinder classes, Streamlit interface, exact campus
+boundary, car roads, walking shortcuts, GPS-calibrated real distances,
+interactive 2D map and 3D animated campus application.
+We are enhancing it more with real campus data so the application
+becomes full-fledged real. The complete working application will be
+displayed on the day of presentation.
+
+Run console:  python campus_pathfinder.py
+Run interface: streamlit run app.py
